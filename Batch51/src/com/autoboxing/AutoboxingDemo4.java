@@ -7,7 +7,7 @@ public class AutoboxingDemo4
 		Integer a = Integer.valueOf(15);
 		Integer b = Integer.valueOf("25");
 		
-		Integer c = Integer.valueOf("111", 36); //base is 36  
+		Integer c = Integer.valueOf("124", 36); //base is 36  
 		
 		System.out.println(a);
 		System.out.println(b);

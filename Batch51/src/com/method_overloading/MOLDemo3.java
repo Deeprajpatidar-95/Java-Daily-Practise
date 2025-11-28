@@ -2,7 +2,7 @@ package com.method_overloading;
 
 class Alpha
 {
-//	public void accept(int x)
+//	 public void accept(int x)
 //	{
 //		System.out.println("Integer Type");
 //	}
@@ -14,7 +14,7 @@ class Alpha
 
 class Beta extends Alpha
 {
-//	public void accept(float x)
+//	protected void accept(float x)
 //	{
 //		System.out.println("Float Type");
 //	}
@@ -29,6 +29,6 @@ public class MOLDemo3
 	public static void main(String[] args) 
 	{
 		Beta beta = new Beta();
-		beta.accept('A');
+		beta.accept(9);
 	}
 }
