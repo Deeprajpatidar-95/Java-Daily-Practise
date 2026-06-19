@@ -9,7 +9,7 @@ public class CountLetter
 		Scanner sc = new Scanner(System.in);
         System.out.print("Enter a String :");
 		 String str = sc.nextLine();
-		 int uppercase = 0, lowercase = 0;
+		 int uppercase = 0, lowercase = 0,digit=0,special=0;
 		 
 		 for(int i=0; i<str.length(); i++)
 		 {
@@ -22,9 +22,19 @@ public class CountLetter
 			 {
 				 lowercase++;
 			 }
+			 else if(Character.isDigit(ch))
+			 {
+				 digit++;
+			 }
+			 else
+			 {
+				 special++;
+			 }
 		 }
 		 System.out.println("UpperCase Letter :"+uppercase);
 		 System.out.println("LowerCase Letter :"+lowercase);
+		 System.out.println(digit);
+		 System.out.println(special);
 		 sc.close();
 	}
 }

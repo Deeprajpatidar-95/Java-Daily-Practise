@@ -20,3 +20,4 @@ public class MOLDemo22
 		 t.accept(12, 24);
 	}
 }
+//wideing

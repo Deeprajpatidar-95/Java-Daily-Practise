@@ -24,3 +24,5 @@ public class CompileTimeConstantDemo2
 	}
 
 }
+
+//a is not compile time constant because we can initialize through method

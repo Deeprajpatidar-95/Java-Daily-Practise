@@ -7,14 +7,14 @@ public class OccurrenceCounting
 	public static void main(String[] args) 
 	{
 		Scanner sc = new Scanner(System.in);
-		System.out.print("Enter a One String :");
+		System.out.print("Enter a One String :");//banana
 		String str = sc.nextLine();
 		
-		System.out.print("Enter a Two String :");
+		System.out.print("Enter a Two String :");//a
 		String str1 = sc.nextLine();
 		
-		char ch = str1.charAt(0);
 		char []arr = str.toCharArray();
+		char ch = str1.charAt(0);
 		int count=0;
 		for(int i=0; i<str.length(); i++)
 		{

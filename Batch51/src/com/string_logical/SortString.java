@@ -10,21 +10,22 @@ public class SortString
 		
 		System.out.print("Enter a String :");
 		String str = sc.nextLine();
-		char[] chars = str.toCharArray();
 		
-		for(int i=0; i<chars.length; i++)
+		char []arr = str.toLowerCase().toCharArray();
+		
+		for(int i=0; i<arr.length; i++)
 		{
-			for(int j=i+1; j<chars.length; j++)
+			for(int j=i+1; j<arr.length; j++)
 			{
-				if(chars[i]>chars[j])
+				if(arr[i]>arr[j])
 				{
-					char temp = chars[i];
-					chars[i] = chars[j];
-					chars[j] = temp;
+					char t = arr[i];
+					arr[i]=arr[j];
+					arr[j]=t;
 				}
 			}
 		}
-		System.out.println(new String(chars));
+		System.out.println(new String(arr));
 		sc.close();
 	}
 }

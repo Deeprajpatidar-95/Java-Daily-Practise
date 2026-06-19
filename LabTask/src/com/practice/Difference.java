@@ -1,27 +1,22 @@
 package com.practice;
 
+import java.util.InputMismatchException;
 import java.util.Scanner;
 
-public class AddOneUtilNumber
+public class Difference 
 {
-	public static void main(String[] args) 
-	{
-		Scanner sc = new Scanner(System.in);
-		 System.out.print("Enter a number: ");
-	     int n = Integer.parseInt(sc.nextLine());
-	     
-	     int d,c=0;
-	     while(n!=0)
-	     {
-	    	  d = n%10;
-	    	  if(d==0)
-	    	  {
-	    		  c++;
-	    	  }
-	    	  n/=10;
-	     }
-	     System.out.println(c);
-	    
-	     
-	}
-}
+   public static void main(String[] args)  throws Exception
+   {
+	   Scanner sc = new Scanner(System.in);
+	   try(sc)
+	   {
+		   System.out.println("Enter age : ");
+		   int age = sc.nextInt();
+		   System.out.println("age is : "+age);
+	   }
+	   catch(InputMismatchException e)
+	   {
+		   System.out.println("Input not in proper format!!!");
+	   }
+   } 
+}  
